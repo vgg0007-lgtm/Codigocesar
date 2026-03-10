@@ -2,10 +2,16 @@
 import java.io.File;
 import java.io.FileReader;
 import java.io.FileWriter;
+import java.util.Scanner;
 
 public class AppCaracter {
 
     public static void main(String[] args) throws Exception {
+        Scanner Desplazamiento = new Scanner(System.in);
+
+        System.out.print("Introducir desplazamiento: ");
+
+        int desplazamiento = Desplazamiento.nextInt();
 
         // Declaramos el objeto de tipo File que referencia al fichero de entrada
         File ficheroEntrada = new File("entrada.txt");
