@@ -36,8 +36,9 @@ public class AppCaracter {
 
             // Convertimos el carácter en formato int a char para poder trabajar con el
 
-            caracterInt += desplazamiento;
-
+            if (caracterInt >= 33) {
+                caracterInt += movimiento;
+            }
             char caracter = (char) caracterInt;
 
             /*
